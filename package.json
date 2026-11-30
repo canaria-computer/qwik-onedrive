@@ -35,7 +35,7 @@
     "@iconify/json": "^2.2.314",
     "@tailwindcss/forms": "^0.5.10",
     "@tailwindcss/typography": "^0.5.16",
-    "@types/eslint": "8.56.10",
+    "@types/eslint": "8.56.12",
     "@types/fscreen": "^1.0.4",
     "@types/node": "20.14.11",
     "@typescript-eslint/eslint-plugin": "7.16.1",
