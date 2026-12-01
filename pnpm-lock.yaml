@@ -40,7 +40,7 @@ importers:
         version: 2.0.2
       tinygesture:
         specifier: ^3.0.0
-        version: 3.0.0
+        version: 3.0.1
     devDependencies:
       '@builder.io/qwik':
         specifier: ^1.12.1
@@ -2507,8 +2507,8 @@ packages:
     resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
     engines: {node: '>=18'}
 
-  tinygesture@3.0.0:
-    resolution: {integrity: sha512-UawUggtPCHy+N65ULpR/i6VLH8AzB7jWVvTNoXRFTJNh+ub6lP/SJCxzV/Ua7sJbCt9U9I79wKkKk3wbjcLdbQ==}
+  tinygesture@3.0.1:
+    resolution: {integrity: sha512-dBGw5sbo7V2aUF9eF9z04aeGCD+kvtUBxI5AQRtWM/LY0fGd3Zu6KxOXlcEaXv9c0CG5bH0mpR9hxLCVMwCS2Q==}
 
   to-regex-range@5.0.1:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
@@ -5464,7 +5464,7 @@ snapshots:
 
   tinyexec@1.4.0: {}
 
-  tinygesture@3.0.0: {}
+  tinygesture@3.0.1: {}
 
   to-regex-range@5.0.1:
     dependencies:
