@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@azure/msal-browser':
         specifier: ^3.28.1
-        version: 3.28.1
+        version: 3.30.0
       '@material-tailwind/html':
         specifier: ^2.3.2
         version: 2.3.2
       '@microsoft/microsoft-graph-client':
         specifier: ^3.0.7
-        version: 3.0.7(@azure/msal-browser@3.28.1)
+        version: 3.0.7(@azure/msal-browser@3.30.0)
       '@microsoft/microsoft-graph-types':
         specifier: ^2.40.0
         version: 2.40.0
@@ -121,12 +121,12 @@ packages:
   '@antfu/install-pkg@2.1.0':
     resolution: {integrity: sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw==}
 
-  '@azure/msal-browser@3.28.1':
-    resolution: {integrity: sha512-OHHEWMB5+Zrix8yKvLVzU3rKDFvh7SOzAzXfICD7YgUXLxfHpTPX2pzOotrri1kskwhHqIj4a5LvhZlIqE7C7g==}
+  '@azure/msal-browser@3.30.0':
+    resolution: {integrity: sha512-I0XlIGVdM4E9kYP5eTjgW8fgATdzwxJvQ6bm2PNiHaZhEuUz47NYw1xHthC9R+lXz4i9zbShS0VdLyxd7n0GGA==}
     engines: {node: '>=0.8.0'}
 
-  '@azure/msal-common@14.16.0':
-    resolution: {integrity: sha512-1KOZj9IpcDSwpNiQNjt0jDYZpQvNZay7QAEi/5DLubay40iGYtLzya/jbjRPLyOTZhEKyL1MzPuw2HqBCjceYA==}
+  '@azure/msal-common@14.16.1':
+    resolution: {integrity: sha512-nyxsA6NA4SVKh5YyRpbSXiMr7oQbwark7JU9LMeg6tJYTSPyAGkdx61wPT4gyxZfxlSxMMEyAsWaubBlNyIa1w==}
     engines: {node: '>=0.8.0'}
 
   '@babel/runtime@7.26.9':
@@ -2799,11 +2799,11 @@ snapshots:
       package-manager-detector: 1.10.0
       tinyexec: 1.4.0
 
-  '@azure/msal-browser@3.28.1':
+  '@azure/msal-browser@3.30.0':
     dependencies:
-      '@azure/msal-common': 14.16.0
+      '@azure/msal-common': 14.16.1
 
-  '@azure/msal-common@14.16.0': {}
+  '@azure/msal-common@14.16.1': {}
 
   '@babel/runtime@7.26.9':
     dependencies:
@@ -3211,12 +3211,12 @@ snapshots:
       - acorn
       - supports-color
 
-  '@microsoft/microsoft-graph-client@3.0.7(@azure/msal-browser@3.28.1)':
+  '@microsoft/microsoft-graph-client@3.0.7(@azure/msal-browser@3.30.0)':
     dependencies:
       '@babel/runtime': 7.26.9
       tslib: 2.8.1
     optionalDependencies:
-      '@azure/msal-browser': 3.28.1
+      '@azure/msal-browser': 3.30.0
 
   '@microsoft/microsoft-graph-types@2.40.0': {}
 
