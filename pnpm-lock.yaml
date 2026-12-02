@@ -34,7 +34,7 @@ importers:
         version: 8.0.4
       openmeteo:
         specifier: ^1.1.5
-        version: 1.1.5
+        version: 1.2.3
       superstruct:
         specifier: ^2.0.2
         version: 2.0.2
@@ -701,8 +701,8 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@openmeteo/sdk@1.19.0':
-    resolution: {integrity: sha512-R9iYVRBs/0vq+iLRA0/quvcnuCsLp8DLsaMF2i6dhkc/C6jJ5RbV3al0bt4gfhwi1R76crDd9nnw6b9x2V1yeg==}
+  '@openmeteo/sdk@1.31.2':
+    resolution: {integrity: sha512-/nV/fWQ6ZbN//12/T2uc+WNZ2o9oWQkTxVvNZfX0jgCm9v3+5vKuJ4szEKtPg16JF7rmETxO2uqjAUDc70H1wQ==}
     engines: {node: '>=12.0'}
 
   '@pkgjs/parseargs@0.11.0':
@@ -1471,8 +1471,8 @@ packages:
     resolution: {integrity: sha512-CYcENa+FtcUKLmhhqyctpclsq7QF38pKjZHsGNiSQF5r4FtoKDWabFDl3hzaEQMvT1LHEysw5twgLvpYYb4vbw==}
     engines: {node: ^10.12.0 || >=12.0.0}
 
-  flatbuffers@25.2.10:
-    resolution: {integrity: sha512-7JlN9ZvLDG1McO3kbX0k4v+SUAg48L1rIwEvN6ZQl/eCtgJz9UylTMzE9wrmYrcorgxm3CX/3T/w5VAub99UUw==}
+  flatbuffers@25.9.23:
+    resolution: {integrity: sha512-MI1qs7Lo4Syw0EOzUl0xjs2lsoeqFku44KpngfIduHBYvzm8h2+7K8YMQh1JtVVVrUvhLpNwqVi4DERegUJhPQ==}
 
   flatted@3.3.3:
     resolution: {integrity: sha512-GX+ysw4PBCz0PzosHDepZGANEuFCMLrnRTiEy9McGjmkCQYwRq4A/X786G/fjM/+OjsWSU1ZrY5qyARZmO/uwg==}
@@ -2057,8 +2057,8 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
-  openmeteo@1.1.5:
-    resolution: {integrity: sha512-4VTt8TGW5KlczvSJd7IiRjKkRygmCq3O4T89Qc5c6PAnj0CeH/MGlqb4m9Z/yBtHpZTnaUac/9/t/p4obpFC1A==}
+  openmeteo@1.2.3:
+    resolution: {integrity: sha512-3updmgCMnCAAjAgV3RfhMdIBPi/43RtbjQ4CizHGn52RP9SpgmVCDRpun+Ex75NG3jTF3pZp+d1BPlP9DWMHiQ==}
     engines: {node: '>=12.0'}
 
   optionator@0.9.4:
@@ -3224,9 +3224,9 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.19.1
 
-  '@openmeteo/sdk@1.19.0':
+  '@openmeteo/sdk@1.31.2':
     dependencies:
-      flatbuffers: 25.2.10
+      flatbuffers: 25.9.23
 
   '@pkgjs/parseargs@0.11.0':
     optional: true
@@ -4127,7 +4127,7 @@ snapshots:
       keyv: 4.5.4
       rimraf: 3.0.2
 
-  flatbuffers@25.2.10: {}
+  flatbuffers@25.9.23: {}
 
   flatted@3.3.3: {}
 
@@ -4937,10 +4937,10 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
-  openmeteo@1.1.5:
+  openmeteo@1.2.3:
     dependencies:
-      '@openmeteo/sdk': 1.19.0
-      flatbuffers: 25.2.10
+      '@openmeteo/sdk': 1.31.2
+      flatbuffers: 25.9.23
 
   optionator@0.9.4:
     dependencies:
