@@ -53,7 +53,7 @@ importers:
         version: 1.9.2(tailwindcss@3.4.19)
       '@iconify/json':
         specifier: ^2.2.314
-        version: 2.2.564
+        version: 2.2.565
       '@tailwindcss/forms':
         specifier: ^0.5.10
         version: 0.5.11(tailwindcss@3.4.19)
@@ -516,8 +516,8 @@ packages:
     resolution: {integrity: sha512-93zYdMES/c1D69yZiKDBj0V24vqNzB/koF26KPaagAfd3P/4gUlh3Dys5ogAK+Exi9QyzlD8x/08Zt7wIKcDcA==}
     deprecated: Use @eslint/object-schema instead
 
-  '@iconify/json@2.2.564':
-    resolution: {integrity: sha512-S5LfJTXE+2QnPOI9rHZSrxeT4OM38WqjOIS7NTbue3k1xjGsGeZXFHl7e7u+YLFfWAkESYKsAZPdJR7ZKPe0Og==}
+  '@iconify/json@2.2.565':
+    resolution: {integrity: sha512-/Zo+DTDCbV+ZYnMyu9/SBSsenJaXBd0xvvwe/GURKis5LUgxoF6b4L/DvXNN0MMiKsXiCmK+Pb25xTbBhHy7KQ==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -3053,7 +3053,7 @@ snapshots:
 
   '@humanwhocodes/object-schema@2.0.3': {}
 
-  '@iconify/json@2.2.564':
+  '@iconify/json@2.2.565':
     dependencies:
       '@iconify/types': 2.0.0
       pathe: 2.0.3
