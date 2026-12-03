@@ -44,7 +44,7 @@
     "eslint": "8.57.1",
     "eslint-plugin-qwik": "^1.12.1",
     "postcss": "^8.5.3",
-    "prettier": "3.3.3",
+    "prettier": "3.10.2",
     "prettier-plugin-tailwindcss": "^0.5.14",
     "tailwindcss": "3.4.19",
     "typescript": "5.4.5",
