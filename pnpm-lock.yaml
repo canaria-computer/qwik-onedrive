@@ -101,7 +101,7 @@ importers:
         version: 5.4.5
       undici:
         specifier: ^6.21.1
-        version: 6.21.1
+        version: 6.29.2
       vite:
         specifier: 5.3.5
         version: 5.3.5(@types/node@20.19.43)
@@ -2600,8 +2600,8 @@ packages:
     resolution: {integrity: sha512-raqeBD6NQK4SkWhQzeYKd1KmIG6dllBOTt55Rmkt4HtI9mwdWtJljnrXjAFUBLTSN67HWrOIZ3EPF4kjUw80Bg==}
     engines: {node: '>=14.0'}
 
-  undici@6.21.1:
-    resolution: {integrity: sha512-q/1rj5D0/zayJB2FraXdaWxbhWiNKDvu8naDT2dl1yTlvJp4BLtOcp2a5BvgGNQpYYJzau7tf1WgKv3b+7mqpQ==}
+  undici@6.29.2:
+    resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
   unenv@2.0.0-rc.14:
@@ -2807,7 +2807,7 @@ snapshots:
       '@types/mdx': 2.0.13
       source-map: 0.7.4
       svgo: 3.3.2
-      undici: 6.21.1
+      undici: 6.29.2
       valibot: 0.42.1(typescript@5.4.5)
       vfile: 6.0.2
       vite: 5.3.5(@types/node@20.19.43)
@@ -5556,7 +5556,7 @@ snapshots:
     dependencies:
       '@fastify/busboy': 2.1.1
 
-  undici@6.21.1: {}
+  undici@6.29.2: {}
 
   unenv@2.0.0-rc.14:
     dependencies:
